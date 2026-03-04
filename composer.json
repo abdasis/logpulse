@@ -1,0 +1,29 @@
+{
+    "name": "abdasis/logpulse",
+    "description": "Laravel error observability dashboard with Sentry-inspired UI for viewing and investigating error logs.",
+    "keywords": ["laravel", "logs", "errors", "observability", "dashboard"],
+    "license": "MIT",
+    "type": "library",
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^11.0|^12.0",
+        "illuminate/database": "^11.0|^12.0",
+        "illuminate/http": "^11.0|^12.0",
+        "illuminate/routing": "^11.0|^12.0",
+        "illuminate/support": "^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Abdasis\\LogPulse\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Abdasis\\LogPulse\\LogPulseServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
